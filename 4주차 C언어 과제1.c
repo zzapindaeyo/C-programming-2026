@@ -42,17 +42,15 @@ void exerc3(void)
 void exerc4(void)
 {
     int total;
+    printf("초를 입력하세요: ");
     scanf("%d", &total);
-    
+
     int hours = total / 3600;
     total %= 3600;
     int minutes = total / 60;
-    total %= 60;
-    int seconds = total / 60;
-    total %= 60;
+    int seconds = total % 60;        
 
     printf("%d hours %d mins %d sec\n", hours, minutes, seconds);
-
 }
 
 void exerc5(void)
