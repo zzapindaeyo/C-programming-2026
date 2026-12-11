@@ -66,7 +66,7 @@ void lottoGame(int* lotto, int size)
     int flag;
     for (int i = 0; i < size; i++) {
         number = (rand() % 45) + 1;
-        flag = checkArray(lotto, i - 1, number);
+        flag = checkArray(lotto, i, number);
         if (flag == 1) {
             i--;
         }
