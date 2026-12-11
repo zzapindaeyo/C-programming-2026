@@ -55,9 +55,14 @@ void exerc4(void)
 
 void exerc5(void)
 {
+    void exerc5(void)
+{
     int score1 = 75;
     int attendance = 85;
     int passed = score1 >= 60 && attendance >= 80;
+    printf("passed = %d\n", passed);
+    printf("%s\n", passed ? "합격입니다." : "불합격입니다.");
+}
 }
 
 void exerc6(void)
@@ -69,15 +74,13 @@ void exerc6(void)
     unsigned int permission = READ | WRITE;
     permission |= EXEC;
     printf("permission = 0x%02X\n", permission);
-    return 0;
 }
 
 void exerc7(void)
 {
-    int year;
+    printf("연도를 입력하세요: ");
     scanf("%d", &year);
-    printf("%d", (year % 4 == 0 && year % 100 != 0) || year % 400 == 0);
-    return 0;
+    printf("%d\n", (year % 4 == 0 && year % 100 != 0) || year % 400 == 0);
 }
 
 
