@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "arrayutil.h"
+#include "arrayUtil.h"
 
 void printArray(int* start, int size)
 {
