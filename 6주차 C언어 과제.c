@@ -25,7 +25,7 @@ void project1() {
     case 2:
         printf("2학년입니다.\n");
         break;
-    case 3
+    case 3:
         printf("3학년입니다.\n");
         break;
     default:
@@ -46,27 +46,27 @@ void project2() {
     printf("월 입력(1~12) : ");
     scanf("%d", &month);
 
-    switch (month) {
-    case 2:
-        if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
-            days = 29;
-        }
-        else {
-            days = 28;
-            break;
-    case 4:
-    case 6:
-    case 9:
-    case 11:
-        days = 30;
-        break;
-    default:
-        days = 31;
-        break;
-        }
-
-        printf("%d년 %d월은 %d일까지 있습니다.\n", year, month, days);
+   switch (month) {
+case 2:
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+        days = 29;
     }
+    else {
+        days = 28;
+    }
+    break;
+case 4:
+case 6:
+case 9:
+case 11:
+    days = 30;
+    break;
+default:
+    days = 31;
+    break;
+}
+
+printf("%d년 %d월은 %d일까지 있습니다.\n", year, month, days);
 
 }
 
